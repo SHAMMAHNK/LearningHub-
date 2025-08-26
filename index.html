@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnHub - Modern E-Learning Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #2f4fda 0%, #764ba2 100%);
+        }
+        
+        .course-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .progress-ring {
+            transition: stroke-dashoffset 0.5s ease;
+        }
+        
+        .hero-pattern {
+            background-image: radial-gradient(circle at center, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <span class="text-2xl font-bold text-indigo-600">LearnHub</span>
+                    </div>
+                    <div class="hidden md:ml-10 md:flex md:space-x-8">
+                        <a href="#" class="text-gray-900 hover:text-indigo-600 px-3 py-2 font-medium">Courses</a>
+                        <a href="#" class="text-gray-900 hover:text-indigo-600 px-3 py-2 font-medium">Categories</a>
+                        <a href="#" class="text-gray-900 hover:text-indigo-600 px-3 py-2 font-medium">Instructors</a>
+                        <a href="#" class="text-gray-900 hover:text-indigo-600 px-3 py-2 font-medium">About</a>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button class="bg-indigo-600 text-white px-6 py-2 rounded-lg font-medium hover:bg-indigo-700 transition">
+                        Sign Up
+                    </button>
+                    <button class="text-gray-900 px-6 py-2 rounded-lg font-medium hover:text-indigo-600 transition">
+                        Login
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white pt-24 pb-20 hero-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-5xl font-bold mb-6 leading-tight">
+                        Learn from the world's best instructors
+                    </h1>
+                    <p class="text-xl mb-8 text-indigo-100">
+                        Discover thousands of courses in programming, design, business, and more. 
+                        Start your learning journey today with expert-led content.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <button class="bg-white text-indigo-600 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-gray-100 transition">
+                            Explore Courses
+                        </button>
+                        <button class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-indigo-600 transition">
+                            Watch Demo
+                        </button>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="floating">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d1971dce-f626-4c76-9fcf-23e78f0e5a56.png" alt="Diverse group of students engaged in online learning with laptops and tablets in a modern digital classroom environment" class="rounded-2xl shadow-2xl">
+                    </div>
+                    <div class="absolute -top-4 -right-4 bg-white p-4 rounded-xl shadow-lg">
+                        <div class="text-2xl font-bold text-indigo-600">4.9/5</div>
+                        <div class="text-sm text-gray-600">Student Rating</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl font-bold text-indigo-600">10K+</div>
+                    <div class="text-gray-600">Courses</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-indigo-600">500+</div>
+                    <div class="text-gray-600">Instructors</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-indigo-600">100K+</div>
+                    <div class="text-gray-600">Students</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-indigo-600">95%</div>
+                    <div class="text-gray-600">Completion Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Courses -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Featured Courses</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Handpicked courses from our top instructors to kickstart your learning journey
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Course 1 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden course-card">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/0aff32a5-e648-4063-81fe-729ddc546cb3.png" alt="Modern web development course interface showing HTML, CSS and JavaScript code examples with clean design" class="w-full h-48 object-cover">
+                        <div class="absolute top-4 left-4 bg-indigo-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            Web Development
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Complete Web Developer Bootcamp</h3>
+                        <p class="text-gray-600 mb-4">Master HTML, CSS, JavaScript, React and build real-world projects</p>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center">
+                                <div class="w-8 h-8 rounded-full bg-gray-300 mr-2">
+                                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/25dfc5d4-b046-46c1-a7b0-0875a5082654.png" alt="Professional web development instructor Sarah Chen smiling confidently" class="w-full h-full rounded-full object-cover">
+                                </div>
+                                <span class="text-sm text-gray-600">Sarah Chen</span>
+                            </div>
+                            <div class="text-yellow-500">
+                                <i class="fas fa-star"></i>
+                                <span class="text-gray-600 ml-1">4.9</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">$89.99</span>
+                            <button class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">
+                                Enroll Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden course-card">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b8b0f84d-a6e1-401d-88a0-521898757827.png" alt="Data science visualization dashboard with charts, graphs and analytics metrics displayed on multiple screens" class="w-full h-48 object-cover">
+                        <div class="absolute top-4 left-4 bg-green-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            Data Science
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Data Science & Machine Learning</h3>
+                        <p class="text-gray-600 mb-4">Learn Python, Pandas, NumPy, and build ML models from scratch</p>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center">
+                                <div class="w-8 h-8 rounded-full bg-gray-300 mr-2">
+                                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/0ec2f5c1-1130-40fa-849d-cbcf6e7fd1d4.png" alt="Data science expert Dr. Michael Rodriguez in professional attire" class="w-full h-full rounded-full object-cover">
+                                </div>
+                                <span class="text-sm text-gray-600">Dr. Michael Rodriguez</span>
+                            </div>
+                            <div class="text-yellow-500">
+                                <i class="fas fa-star"></i>
+                                <span class="text-gray-600 ml-1">4.8</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">$129.99</span>
+                            <button class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">
+                                Enroll Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden course-card">
+                    <div class="relative">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/bfe5a5ff-1624-4f5a-ab4a-a865ca1b30a3.png" alt="UI/UX design workspace with wireframes, mockups and design tools on a modern digital tablet" class="w-full h-48 object-cover">
+                        <div class="absolute top-4 left-4 bg-purple-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            Design
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">UX/UI Design Masterclass</h3>
+                        <p class="text-gray-600 mb-4">Create stunning interfaces with Figma, learn design principles</p>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center">
+                                <div class="w-8 h-8 rounded-full bg-gray-300 mr-2">
+                                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9887d5c6-2616-4926-95d5-a681947b1934.png" alt="Creative UX designer Emily Johnson with vibrant personality" class="w-full h-full rounded-full object-cover">
+                                </div>
+                                <span class="text-sm text-gray-600">Emily Johnson</span>
+                            </div>
+                            <div class="text-yellow-500">
+                                <i class="fas fa-star"></i>
+                                <span class="text-gray-600 ml-1">4.7</span>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-indigo-600">$79.99</span>
+                            <button class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">
+                                Enroll Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <button class="border-2 border-indigo-600 text-indigo-600 px-8 py-3 rounded-lg font-semibold hover:bg-indigo-600 hover:text-white transition">
+                    View All Courses
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Dashboard Preview -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Your Learning Dashboard</h2>
+                <p class="text-xl text-gray-600">Track your progress and continue your learning journey</p>
+            </div>
+
+            <div class="bg-gray-50 rounded-3xl p-8 shadow-lg">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Progress Overview -->
+                    <div class="bg-white rounded-2xl p-6 shadow-md">
+                        <h3 class="text-xl font-bold mb-4">Learning Progress</h3>
+                        <div class="flex items-center justify-center mb-6">
+                            <svg class="w-32 h-32" viewBox="0 0 36 36">
+                                <circle cx="18" cy="18" r="15.9155" fill="none" stroke="#e6e6e6" stroke-width="2"/>
+                                <circle cx="18" cy="18" r="15.9155" fill="none" stroke="#4f46e5" stroke-width="2" stroke-dasharray="100, 100" class="progress-ring" style="stroke-dasharray: 75, 100; transform: rotate(-90deg); transform-origin: 50% 50%;"/>
+                                <text x="18" y="20.5" text-anchor="middle" font-size="8" fill="#4f46e5" font-weight="bold">75%</text>
+                            </svg>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-gray-600 mb-2">Overall Completion</p>
+                            <div class="flex justify-center space-x-4">
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-indigo-600">3</div>
+                                    <div class="text-sm text-gray-600">Courses</div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-indigo-600">42</div>
+                                    <div class="text-sm text-gray-600">Hours</div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-indigo-600">15</div>
+                                    <div class="text-sm text-gray-600">Lessons</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Current Courses -->
+                    <div class="bg-white rounded-2xl p-6 shadow-md">
+                        <h3 class="text-xl font-bold mb-4">Active Courses</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between p-3 bg-indigo-50 rounded-lg">
+                                <div>
+                                    <h4 class="font-semibold text-sm">Web Development</h4>
+                                    <div class="w-full bg-gray-200 rounded-full h-1 mt-1">
+                                        <div class="bg-indigo-600 h-1 rounded-full" style="width: 65%"></div>
+                                    </div>
+                                </div>
+                                <span class="text-xs text-indigo-600 font-semibold">65%</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-green-50 rounded-lg">
+                                <div>
+                                    <h4 class="font-semibold text-sm">Python Programming</h4>
+                                    <div class="w-full bg-gray-200 rounded-full h-1 mt-1">
+                                        <div class="bg-green-600 h-1 rounded-full" style="width: 40%"></div>
+                                    </div>
+                                </div>
+                                <span class="text-xs text-green-600 font-semibold">40%</span>
+                            </div>
+                            <div class="flex items-center justify-between p-3 bg-purple-50 rounded-lg">
+                                <div>
+                                    <h4 class="font-semibold text-sm">UX Design</h4>
+                                    <div class="w-full bg-gray-200 rounded-full h-1 mt-1">
+                                        <div class="bg-purple-600 h-1 rounded-full" style="width: 25%"></div>
+                                    </div>
+                                </div>
+                                <span class="text-xs text-purple-600 font-semibold">25%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Achievements -->
+                    <div class="bg-white rounded-2xl p-6 shadow-md">
+                        <h3 class="text-xl font-bold mb-4">Achievements</h3>
+                        <div class="grid grid-cols-3 gap-4">
+                            <div class="text-center p-3 bg-yellow-100 rounded-lg">
+                                <i class="fas fa-trophy text-yellow-600 text-2xl mb-2"></i>
+                                <p class="text-xs font-semibold">First Course</p>
+                            </div>
+                            <div class="text-center p-3 bg-blue-100 rounded-lg">
+                                <i class="fas fa-clock text-blue-600 text-2xl mb-2"></i>
+                                <p class="text-xs font-semibold">10h Learning</p>
+                            </div>
+                            <div class="text-center p-3 bg-green-100 rounded-lg">
+                                <i class="fas fa-check-circle text-green-600 text-2xl mb-2"></i>
+                                <p class="text-xs font-semibold">Quiz Master</p>
+                            </div>
+                        </div>
+                        <button class="w-full mt-4 bg-gray-100 text-gray-700 py-2 rounded-lg hover:bg-gray-200 transition">
+                            View All Ac
+</body>
+</html>
